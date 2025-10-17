@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="dark">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Store</title>
+  <!-- ^========|> Favicon  -->
+  <link rel="icon" href="./assets/imgs/favicon.png" />
+  <!-- ^========|> Lora Font  -->
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400..700;1,400..700&display=swap"
+    rel="stylesheet" />
+  <!-- *========|> Font awesome library -->
+  <link rel="stylesheet" href="./assets/css/all.min.css" />
+  <!-- *========|> Bootstrap -->
+  <link rel="stylesheet" href="./assets/css/bootstrap.min.css" />
+  <!-- *========|> Main stylesheet -->
+  <link rel="stylesheet" href="./assets/css/style.css" />
+</head>
+
+<body>
+  <main>
+    <div class="container">
+      <h1 class="h2 text-center py-3">Product Management System</h1>
+      <form>
+        <div class="form-floating mb-3">
+          <input type="text" class="form-control" id="productNameInput" placeholder="type product name" />
+          <label for="productNameInput">Name</label>
+        </div>
+        <div class="form-floating mb-3">
+          <input type="text" class="form-control" id="productCategoryInput" placeholder="type product category" />
+          <label for="productCategoryInput">Category</label>
+        </div>
+        <div class="form-floating mb-3">
+          <input type="number" class="form-control" id="productPriceInput" placeholder="type product price" />
+          <label for="productPriceInput">Price</label>
+        </div>
+        <div class="form-floating mb-3">
+          <textarea class="form-control" id="productDescriptionInput" placeholder="type product description"></textarea>
+          <label for="productDescriptionInput">Description</label>
+        </div>
+        <div class="mb-3">
+          <label for="productImageInput" class="form-label">Choose Product Image</label>
+          <input class="form-control" type="file" id="productImageInput" multiple />
+        </div>
+        <button class="btn btn-primary" type="button" onclick="getInputValue()" id="addBtn">
+          Add Product
+        </button>
+        <button class="btn btn-info d-none" type="button" onclick="updateproduct()" id="updateBtn">
+          update product
+        </button>
+
+
+        <div class=" input-group my-5 w-75 mx-auto">
+          <span class="input-group-text" id="basic-addon1">
+            <i class="fa-solid fa-magnifying-glass"></i>
+          </span>
+          <input type="search" id="searchInput" onkeyup="searchElement(this.value)" class="form-control"
+            placeholder="search product here ...." />
+        </div>
+      </form>
+
+
+      <div class="row g-4 pb-5" id="productRow">
+
+
+
+      </div>
+    </div>
+  </main>
+
+  <!-- ?========|> Boostrap Js file -->
+  <script src="./assets/js/bootstrap.bundle.min.js"></script>
+  <!-- ?========|> Main Js File -->
+  <script src="./assets/js/index.js"></script>
+</body>
+
+</html>

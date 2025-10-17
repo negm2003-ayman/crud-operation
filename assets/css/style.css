@@ -1,0 +1,16 @@
+:root {
+  --main-dark-color: #101214;
+  --secondary-dark-color: #161a1d;
+  --tertiary-dark-color: #333;
+}
+
+.product-card {
+  background-color: var(--tertiary-dark-color);
+}
+
+img {
+  height: 250px;
+  object-fit: contain;
+  background-color: #fff;
+  padding: 15px;
+}
